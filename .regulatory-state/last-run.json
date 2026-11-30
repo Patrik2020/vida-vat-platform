@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-11-29T11:55:35.083Z",
+  "checkedAt": "2026-11-30T13:39:06.337Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
     "bootstrap": 0,
-    "unchanged": 4,
-    "changed": 0,
+    "unchanged": 3,
+    "changed": 1,
     "errors": 3
   },
   "results": [
@@ -35,11 +35,11 @@
     },
     {
       "sourceId": "EU-VIDA-OVERVIEW",
-      "status": "unchanged",
+      "status": "changed",
       "previousSha256": "bc6288b79cdc078eb12c0573d953ddf61109074471c90e02066168ccdecad19e",
-      "currentSha256": "bc6288b79cdc078eb12c0573d953ddf61109074471c90e02066168ccdecad19e",
-      "issueCreated": false,
-      "message": "No normalized content change detected."
+      "currentSha256": "9d5ed3b04f7adfb7cd52158f5b2bd70e93486a283e42ad5760e8256289cb7332",
+      "issueCreated": true,
+      "message": "Change recorded; production rules were not modified."
     },
     {
       "sourceId": "EU-VIDA-DIR-2025-516",

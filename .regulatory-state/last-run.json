@@ -1,29 +1,29 @@
 {
-  "checkedAt": "2026-11-30T13:39:06.337Z",
+  "checkedAt": "2026-12-01T21:02:08.934Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
     "bootstrap": 0,
-    "unchanged": 3,
-    "changed": 1,
-    "errors": 3
+    "unchanged": 5,
+    "changed": 2,
+    "errors": 0
   },
   "results": [
     {
       "sourceId": "HU-AFA-ACT",
-      "status": "unchanged",
+      "status": "changed",
       "previousSha256": "e0310bb592130cc35d4315b0da3a891ccd3cd1334d6b73b6891464fd77121fd0",
-      "currentSha256": "e0310bb592130cc35d4315b0da3a891ccd3cd1334d6b73b6891464fd77121fd0",
-      "issueCreated": false,
-      "message": "No normalized content change detected."
+      "currentSha256": "743bf09b6a93763286206da6b6b826450cdabfd0feb0ff7b77a1108e086abe19",
+      "issueCreated": true,
+      "message": "Change recorded; production rules were not modified."
     },
     {
       "sourceId": "HU-NAV-VAT-INDEX",
-      "status": "unchanged",
+      "status": "changed",
       "previousSha256": "adaf4535d350ed3f9581f1e429e1ff0b63b6d67d7a7c972462446425fa4c74f0",
-      "currentSha256": "adaf4535d350ed3f9581f1e429e1ff0b63b6d67d7a7c972462446425fa4c74f0",
-      "issueCreated": false,
-      "message": "No normalized content change detected."
+      "currentSha256": "5de8381f68dfd3f73b8115e79abda5922555e6da4844a78ecbf977a12720b765",
+      "issueCreated": true,
+      "message": "Change recorded; production rules were not modified."
     },
     {
       "sourceId": "HU-NAV-INFO-2026",
@@ -35,35 +35,35 @@
     },
     {
       "sourceId": "EU-VIDA-OVERVIEW",
-      "status": "changed",
-      "previousSha256": "bc6288b79cdc078eb12c0573d953ddf61109074471c90e02066168ccdecad19e",
+      "status": "unchanged",
+      "previousSha256": "9d5ed3b04f7adfb7cd52158f5b2bd70e93486a283e42ad5760e8256289cb7332",
       "currentSha256": "9d5ed3b04f7adfb7cd52158f5b2bd70e93486a283e42ad5760e8256289cb7332",
-      "issueCreated": true,
-      "message": "Change recorded; production rules were not modified."
+      "issueCreated": false,
+      "message": "No normalized content change detected."
     },
     {
       "sourceId": "EU-VIDA-DIR-2025-516",
-      "status": "error",
+      "status": "unchanged",
       "previousSha256": "93a852eeee3e18614af7cc32b6279ef3c065d51b78596666940c1c42ffe5c4d1",
-      "currentSha256": null,
+      "currentSha256": "93a852eeee3e18614af7cc32b6279ef3c065d51b78596666940c1c42ffe5c4d1",
       "issueCreated": false,
-      "message": "Normalized content is unexpectedly short (0 chars; expected at least 5000)."
+      "message": "No normalized content change detected."
     },
     {
       "sourceId": "EU-VIDA-REG-2025-517",
-      "status": "error",
+      "status": "unchanged",
       "previousSha256": "ea8db4cc82cfca032650cd2a1f48a1fff0a7b8b4c3fc8ada5a7ae2ebe0d24257",
-      "currentSha256": null,
+      "currentSha256": "ea8db4cc82cfca032650cd2a1f48a1fff0a7b8b4c3fc8ada5a7ae2ebe0d24257",
       "issueCreated": false,
-      "message": "Normalized content is unexpectedly short (0 chars; expected at least 3000)."
+      "message": "No normalized content change detected."
     },
     {
       "sourceId": "EU-VIDA-IMPL-2025-518",
-      "status": "error",
+      "status": "unchanged",
       "previousSha256": "955ae966435b5d9dc3a1829bb00566e4f7ff1b1279624dfe9d11ffa5519af4e6",
-      "currentSha256": null,
+      "currentSha256": "955ae966435b5d9dc3a1829bb00566e4f7ff1b1279624dfe9d11ffa5519af4e6",
       "issueCreated": false,
-      "message": "Normalized content is unexpectedly short (0 chars; expected at least 3000)."
+      "message": "No normalized content change detected."
     }
   ]
 }

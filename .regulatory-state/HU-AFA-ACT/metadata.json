@@ -1,9 +1,9 @@
 {
   "sourceId": "HU-AFA-ACT",
-  "fetchedAt": "2026-10-23T08:32:09.456Z",
+  "fetchedAt": "2026-12-01T21:02:08.934Z",
   "finalUrl": "https://njt.jog.gov.hu/jogszabaly/2007-127-00-00",
   "httpStatus": 200,
   "contentType": "text/html; charset=UTF-8",
-  "sha256": "e0310bb592130cc35d4315b0da3a891ccd3cd1334d6b73b6891464fd77121fd0",
-  "normalizedCharacters": 457604
+  "sha256": "743bf09b6a93763286206da6b6b826450cdabfd0feb0ff7b77a1108e086abe19",
+  "normalizedCharacters": 457917
 }

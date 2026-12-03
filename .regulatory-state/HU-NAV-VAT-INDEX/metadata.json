@@ -1,9 +1,9 @@
 {
   "sourceId": "HU-NAV-VAT-INDEX",
-  "fetchedAt": "2026-12-01T21:02:08.934Z",
+  "fetchedAt": "2026-12-03T02:14:25.137Z",
   "finalUrl": "https://nav.gov.hu/ado/afa",
   "httpStatus": 200,
   "contentType": "text/html;charset=UTF-8",
-  "sha256": "5de8381f68dfd3f73b8115e79abda5922555e6da4844a78ecbf977a12720b765",
-  "normalizedCharacters": 21379
+  "sha256": "a0174cd9e3eb7f9762e0ae1b40c32203f3d5503d6c829865eb4f45945acf0dc9",
+  "normalizedCharacters": 21382
 }

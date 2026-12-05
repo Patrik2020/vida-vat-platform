@@ -763,8 +763,6 @@ Egyéb adónemek, kötelezettségek
 95. A belföldi gépjárművek adója 2026.10.01.
 2026.08.07.
 96. A kiskereskedelmi adó 2026. 08. 07.
-2026.02.20.
-99. Kisadózó vállalkozók tételes adója (kata) 2026. 02. 20.
 Eljárási szabályok
 2026.01.22.
 01. Bejelentkezés a NAV-hoz: adószám és adóazonosító jel kiváltása 2026.01.22.

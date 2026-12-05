@@ -1,9 +1,9 @@
 {
   "sourceId": "HU-NAV-INFO-2026",
-  "fetchedAt": "2026-12-03T02:14:25.137Z",
+  "fetchedAt": "2026-12-05T11:56:23.174Z",
   "finalUrl": "https://nav.gov.hu/ugyfeliranytu/nezzen-utana/inf_fuz/2026",
   "httpStatus": 200,
   "contentType": "text/html;charset=UTF-8",
-  "sha256": "69fb6c8b427eb35bd4b140e18d929db0236a6acf2b2b173c6790f265b852a8e7",
-  "normalizedCharacters": 25574
+  "sha256": "0d2826de9d73ffab8863a39de7493a0dff4633404ab10e28f742bfe94526044f",
+  "normalizedCharacters": 25502
 }

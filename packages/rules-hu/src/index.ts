@@ -22,3 +22,6 @@ export type { PropertySaleExemptionInput, PropertySaleExemptionResult } from './
 
 export { HU_FILING_RULESET, evaluateFilingChannel } from './filing.js';
 export type { FilingChannel, FilingInput } from './filing.js';
+
+export { projectFilingLifecycle } from './filing-lifecycle.js';
+export type { FilingReceipt } from './filing-lifecycle.js';

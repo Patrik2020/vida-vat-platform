@@ -19,3 +19,6 @@ export type { AamThreshold2026Input } from './aam.js';
 export type { ActivityExemptionInput } from './exemptions.js';
 export type { PropertyRentalExemptionInput, PropertyRentalExemptionResult } from './property-rental.js';
 export type { PropertySaleExemptionInput, PropertySaleExemptionResult } from './property-sale.js';
+
+export { HU_FILING_RULESET, evaluateFilingChannel } from './filing.js';
+export type { FilingChannel, FilingInput } from './filing.js';

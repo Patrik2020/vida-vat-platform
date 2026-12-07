@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: vida-vat-sandbox
+    runtime: node
+    plan: free
+    buildCommand: corepack enable && pnpm install --frozen-lockfile=false && pnpm --filter @vida/api... build
+    startCommand: pnpm --filter @vida/api start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: ENABLE_PLAYGROUND
+        value: 'true'
+      - key: NODE_ENV
+        value: production

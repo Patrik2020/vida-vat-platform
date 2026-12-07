@@ -18,6 +18,7 @@ import {
 } from '@vida/rules-hu';
 import { sendApiError } from './errors.js';
 import { OPENAPI_DOCUMENT } from './openapi.js';
+import { PLAYGROUND_HTML } from './playground.js';
 
 const isoDate = z.iso.date();
 const signedDecimal = z.string().regex(/^-?\d+(\.\d+)?$/);
@@ -99,6 +100,10 @@ export function buildServer() {
     uiConfig: { docExpansion: 'list', deepLinking: true },
     staticCSP: true
   });
+
+  if (process.env.ENABLE_PLAYGROUND === 'true') {
+    app.get('/playground', async (_request, reply) => reply.header('Cache-Control', 'no-store').type('text/html; charset=utf-8').send(PLAYGROUND_HTML));
+  }
 
   app.get('/health', async () => ({ status: 'ok', service: 'vida-vat-platform', version: '0.7.0' }));
   app.get('/openapi.json', async () => OPENAPI_DOCUMENT);

@@ -16,12 +16,12 @@ export type FilingReceipt = Readonly<{
 export function projectFilingLifecycle(receipts: readonly FilingReceipt[]) {
   const unique = new Map<string, FilingReceipt>();
   for (const receipt of receipts) {
-    if (!receipt.id || !receipt.taxpayerId || !receipt.period || !receipt.payloadHash || !receipt.rulesetId ||
+    if (!['form', 'eafa_web', 'eafa_m2m'].includes(receipt.channel) || !['pending', 'accepted', 'rejected'].includes(receipt.status) || receipt.correctionOf === receipt.id || receipt.correctionOf === '' || !receipt.id || !receipt.taxpayerId || !receipt.period || !receipt.payloadHash || !receipt.rulesetId ||
         !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(receipt.submittedAt) ||
         !Number.isFinite(Date.parse(receipt.submittedAt)) ||
         new Date(receipt.submittedAt).toISOString() !== receipt.submittedAt) throw new Error('Invalid receipt');
     const previous = unique.get(receipt.id);
-    if (previous && (Object.keys(receipt) as (keyof FilingReceipt)[]).some(key => receipt[key] !== previous[key])) throw new Error('Conflicting receipt ID');
+    if (previous && (Array.from(new Set([...Object.keys(receipt), ...Object.keys(previous)])) as (keyof FilingReceipt)[]).some(key => receipt[key] !== previous[key])) throw new Error('Conflicting receipt ID');
     unique.set(receipt.id, receipt);
   }
   const ordered = [...unique.values()].sort((a,b) => a.submittedAt.localeCompare(b.submittedAt) || a.id.localeCompare(b.id));
@@ -30,6 +30,7 @@ export function projectFilingLifecycle(receipts: readonly FilingReceipt[]) {
   const originals = ordered.filter(r => !r.correctionOf && r.status !== 'rejected');
   const original = originals[0];
   const review = (reason: string) => ({ status: 'manual_review' as const, reason, activeId: null, chain: [] as string[] });
+  if (!original && ordered.some(r => r.correctionOf && r.status !== 'rejected')) return review('Correction without original');
   if (!original) return { status: 'no_accepted_original' as const, activeId: null, chain: [] as string[] };
   if (original.status === 'pending' || originals[1]?.submittedAt === original.submittedAt) return review('Original order or acceptance unresolved');
   const chain = [original.id];

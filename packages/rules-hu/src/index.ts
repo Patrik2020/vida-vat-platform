@@ -28,3 +28,6 @@ export type { FilingReceipt } from './filing-lifecycle.js';
 
 export { EAFA_SCHEMA_VERSION, EAFA_SPEC_SOURCE, prepareEafaDraft } from './eafa-m2m.js';
 export type { EafaIssue, EafaDraft, EafaPreparationPort } from './eafa-m2m.js';
+
+export { EAFA_XSD_RELEASE, EAFA_XSD_NAMESPACE, EAFA_XSD_SOURCE, createEafaXmlValidator } from './eafa-xsd.js';
+export type { EafaSchemaEngine } from './eafa-xsd.js';

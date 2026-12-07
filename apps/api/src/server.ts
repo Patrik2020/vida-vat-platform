@@ -3,6 +3,8 @@ import fastifySwagger from '@fastify/swagger';
 import fastifySwaggerUi from '@fastify/swagger-ui';
 import { z } from 'zod';
 import {
+  createEafaSimulator,
+  prepareEafaDraft,
   aggregateHungaryVatInvoice,
   calculateHungaryVat,
   classifyHungaryVatRate,
@@ -103,6 +105,21 @@ export function buildServer() {
 
   if (process.env.ENABLE_PLAYGROUND === 'true') {
     app.get('/playground', async (_request, reply) => reply.header('Cache-Control', 'no-store').type('text/html; charset=utf-8').send(PLAYGROUND_HTML));
+  }
+
+  if (process.env.ENABLE_PLAYGROUND === 'true') {
+    app.post('/sandbox/eafa/prepare', async (request, reply) => {
+      const parsed = z.object({ scenario: z.enum(['success', 'warning', 'rejected', 'unavailable']) }).strict().safeParse(request.body);
+      if (!parsed.success) return sendApiError(request, reply, 400, 'invalid_request', 'Only a synthetic scenario is accepted');
+      try {
+        const result = await prepareEafaDraft(createEafaSimulator(parsed.data.scenario), {
+          taxpayerId: 'SIMULATION', period: '2027-07', xml: '<simulation-fixture/>', schemaVersion: '2.0'
+        });
+        return { simulation: true, navTransmission: false, ...result };
+      } catch {
+        return reply.code(503).send({ simulation: true, navTransmission: false, status: 'unavailable' });
+      }
+    });
   }
 
   app.get('/health', async () => ({ status: 'ok', service: 'vida-vat-platform', version: '0.7.0' }));

@@ -25,3 +25,6 @@ export type { FilingChannel, FilingInput } from './filing.js';
 
 export { projectFilingLifecycle } from './filing-lifecycle.js';
 export type { FilingReceipt } from './filing-lifecycle.js';
+
+export { EAFA_SCHEMA_VERSION, EAFA_SPEC_SOURCE, prepareEafaDraft } from './eafa-m2m.js';
+export type { EafaIssue, EafaDraft, EafaPreparationPort } from './eafa-m2m.js';

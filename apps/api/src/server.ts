@@ -20,6 +20,7 @@ import {
 } from '@vida/rules-hu';
 import { sendApiError } from './errors.js';
 import { OPENAPI_DOCUMENT } from './openapi.js';
+import { createSandboxAuditJournal } from './sandbox-audit.js';
 import { PLAYGROUND_HTML } from './playground.js';
 
 const isoDate = z.iso.date();
@@ -108,6 +109,7 @@ export function buildServer() {
   }
 
   if (process.env.ENABLE_PLAYGROUND === 'true') {
+    const audit = createSandboxAuditJournal();
     app.post('/sandbox/eafa/prepare', async (request, reply) => {
       const parsed = z.object({ scenario: z.enum(['success', 'warning', 'rejected', 'unavailable']) }).strict().safeParse(request.body);
       if (!parsed.success) return sendApiError(request, reply, 400, 'invalid_request', 'Only a synthetic scenario is accepted');
@@ -115,9 +117,11 @@ export function buildServer() {
         const result = await prepareEafaDraft(createEafaSimulator(parsed.data.scenario), {
           taxpayerId: 'SIMULATION', period: '2027-07', xml: '<simulation-fixture/>', schemaVersion: '2.0'
         });
-        return { simulation: true, navTransmission: false, ...result };
+        const auditEntry = audit.append(parsed.data.scenario, result.status);
+        return { simulation: true, navTransmission: false, ...result, auditEntry };
       } catch {
-        return reply.code(503).send({ simulation: true, navTransmission: false, status: 'unavailable' });
+        const auditEntry = audit.append(parsed.data.scenario, 'unavailable');
+        return reply.code(503).send({ simulation: true, navTransmission: false, status: 'unavailable', auditEntry });
       }
     });
   }

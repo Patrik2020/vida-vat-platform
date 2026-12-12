@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-11T19:31:55.095Z",
+  "checkedAt": "2026-12-12T18:10:43.112Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
     "bootstrap": 0,
-    "unchanged": 3,
-    "changed": 1,
+    "unchanged": 4,
+    "changed": 0,
     "errors": 3
   },
   "results": [
@@ -27,11 +27,11 @@
     },
     {
       "sourceId": "HU-NAV-INFO-2026",
-      "status": "changed",
-      "previousSha256": "0d2826de9d73ffab8863a39de7493a0dff4633404ab10e28f742bfe94526044f",
+      "status": "unchanged",
+      "previousSha256": "d11fe71e440c8fafe08b2570f983874eaf855021d3dd97af6533c37325e8c2d7",
       "currentSha256": "d11fe71e440c8fafe08b2570f983874eaf855021d3dd97af6533c37325e8c2d7",
-      "issueCreated": true,
-      "message": "Change recorded; production rules were not modified."
+      "issueCreated": false,
+      "message": "No normalized content change detected."
     },
     {
       "sourceId": "EU-VIDA-OVERVIEW",

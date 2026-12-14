@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-13T17:40:32.207Z",
+  "checkedAt": "2026-12-14T19:12:39.169Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
     "bootstrap": 0,
-    "unchanged": 4,
-    "changed": 0,
+    "unchanged": 3,
+    "changed": 1,
     "errors": 3
   },
   "results": [
@@ -19,11 +19,11 @@
     },
     {
       "sourceId": "HU-NAV-VAT-INDEX",
-      "status": "unchanged",
+      "status": "changed",
       "previousSha256": "3de36b7cc170ccfd3fa6f4bd728eab2f0695037448852e2b2b9a14075dfc20ed",
-      "currentSha256": "3de36b7cc170ccfd3fa6f4bd728eab2f0695037448852e2b2b9a14075dfc20ed",
-      "issueCreated": false,
-      "message": "No normalized content change detected."
+      "currentSha256": "bbec4f82a2fe47256d536c26e5ca8d0f200994dceed29baf84df2a09d11016a6",
+      "issueCreated": true,
+      "message": "Change recorded; production rules were not modified."
     },
     {
       "sourceId": "HU-NAV-INFO-2026",

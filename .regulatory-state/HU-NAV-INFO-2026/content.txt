@@ -84,6 +84,7 @@ Adókulcsok, járulékmértékek
 Felhívjuk szíves figyelmét, hogy ha a NAV következő oldalain 2018. január 1-je után közzétett tájékoztatóknak megfelelően jár el, akkor az adózás rendjéről szóló 2017. évi CL. törvény 247. §-a alapján jogkövetkezmény az Ön részére nem állapítható meg. A fentiek alkalmazása az esetleges adóhiány megfizetése alól nem mentesít.
 Adótáblák
 Áfakulcsok, tárgyi adómentes tevékenységek
+Cégautóadó
 EHO 2011-2018
 Fizetendő járulékok
 Illetékmértékek
@@ -473,6 +474,7 @@ Menü
 Adókulcsok, járulékmértékek
 Adótáblák
 Áfakulcsok, tárgyi adómentes tevékenységek
+Cégautóadó
 EHO 2011-2018
 Fizetendő járulékok
 Illetékmértékek
@@ -845,8 +847,8 @@ Jövedéki adó, vám
 Társasági adó
 2026.10.01.
 13. A nonprofit szervezetek adózása 2026.10.01.
-2026.02.02.
-41. A társasági adó legfontosabb szabályai 2026. 02. 02.
+2026.12.16.
+41. A társasági adó legfontosabb szabályai 2026. 12. 16.
 2026.07.28.
 55. Tao-felajánlás 2026. 07. 28.
 2026.01.30.

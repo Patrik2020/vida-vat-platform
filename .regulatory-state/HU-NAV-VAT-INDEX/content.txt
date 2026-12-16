@@ -84,6 +84,7 @@ Adókulcsok, járulékmértékek
 Felhívjuk szíves figyelmét, hogy ha a NAV következő oldalain 2018. január 1-je után közzétett tájékoztatóknak megfelelően jár el, akkor az adózás rendjéről szóló 2017. évi CL. törvény 247. §-a alapján jogkövetkezmény az Ön részére nem állapítható meg. A fentiek alkalmazása az esetleges adóhiány megfizetése alól nem mentesít.
 Adótáblák
 Áfakulcsok, tárgyi adómentes tevékenységek
+Cégautóadó
 EHO 2011-2018
 Fizetendő járulékok
 Illetékmértékek
@@ -473,6 +474,7 @@ Menü
 Adókulcsok, járulékmértékek
 Adótáblák
 Áfakulcsok, tárgyi adómentes tevékenységek
+Cégautóadó
 EHO 2011-2018
 Fizetendő járulékok
 Illetékmértékek

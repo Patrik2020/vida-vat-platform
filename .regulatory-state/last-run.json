@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-16T14:22:02.038Z",
+  "checkedAt": "2026-12-17T09:48:47.837Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
     "bootstrap": 0,
     "unchanged": 2,
-    "changed": 2,
-    "errors": 3
+    "changed": 0,
+    "errors": 5
   },
   "results": [
     {
@@ -19,19 +19,19 @@
     },
     {
       "sourceId": "HU-NAV-VAT-INDEX",
-      "status": "changed",
-      "previousSha256": "06702af7057e95636c9ccc08c1328107de65084f8531e694517f56351cdaa428",
-      "currentSha256": "f314155e39393ea336fa568979baf37d7bbc7bf76e884e96a777af7c7c6213bc",
-      "issueCreated": true,
-      "message": "Change recorded; production rules were not modified."
+      "status": "error",
+      "previousSha256": "f314155e39393ea336fa568979baf37d7bbc7bf76e884e96a777af7c7c6213bc",
+      "currentSha256": null,
+      "issueCreated": false,
+      "message": "native fetch failed: fetch failed; curl/IPv4 fallback failed: Command failed: curl --ipv4 --fail --location --silent --show-error --max-time 25 --user-agent ViDA-Regulatory-Monitor/0.1 (+https://github.com/Patrik2020/vida-vat-platform) --header Accept: text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5 --header Accept-Language: hu-HU,hu;q=0.9,en;q=0.7 --write-out \n__VIDA_CURL_META__%{http_code}\t%{content_type}\t%{url_effective} https://nav.gov.hu/ado/afa\ncurl: (28) Connection timed out after 25002 milliseconds\n"
     },
     {
       "sourceId": "HU-NAV-INFO-2026",
-      "status": "changed",
-      "previousSha256": "d11fe71e440c8fafe08b2570f983874eaf855021d3dd97af6533c37325e8c2d7",
-      "currentSha256": "67c75d8d7ab3994ba779da6b4953336d2806ccfc788f2f40ae097543620ab036",
-      "issueCreated": true,
-      "message": "Change recorded; production rules were not modified."
+      "status": "error",
+      "previousSha256": "67c75d8d7ab3994ba779da6b4953336d2806ccfc788f2f40ae097543620ab036",
+      "currentSha256": null,
+      "issueCreated": false,
+      "message": "native fetch failed: fetch failed; curl/IPv4 fallback failed: Command failed: curl --ipv4 --fail --location --silent --show-error --max-time 25 --user-agent ViDA-Regulatory-Monitor/0.1 (+https://github.com/Patrik2020/vida-vat-platform) --header Accept: text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5 --header Accept-Language: hu-HU,hu;q=0.9,en;q=0.7 --write-out \n__VIDA_CURL_META__%{http_code}\t%{content_type}\t%{url_effective} https://nav.gov.hu/ugyfeliranytu/nezzen-utana/inf_fuz/2026\ncurl: (28) Connection timed out after 25002 milliseconds\n"
     },
     {
       "sourceId": "EU-VIDA-OVERVIEW",

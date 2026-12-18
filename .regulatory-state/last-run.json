@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-17T09:48:47.837Z",
+  "checkedAt": "2026-12-18T09:35:11.794Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
     "bootstrap": 0,
     "unchanged": 2,
-    "changed": 0,
-    "errors": 5
+    "changed": 2,
+    "errors": 3
   },
   "results": [
     {
@@ -19,19 +19,19 @@
     },
     {
       "sourceId": "HU-NAV-VAT-INDEX",
-      "status": "error",
+      "status": "changed",
       "previousSha256": "f314155e39393ea336fa568979baf37d7bbc7bf76e884e96a777af7c7c6213bc",
-      "currentSha256": null,
-      "issueCreated": false,
-      "message": "native fetch failed: fetch failed; curl/IPv4 fallback failed: Command failed: curl --ipv4 --fail --location --silent --show-error --max-time 25 --user-agent ViDA-Regulatory-Monitor/0.1 (+https://github.com/Patrik2020/vida-vat-platform) --header Accept: text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5 --header Accept-Language: hu-HU,hu;q=0.9,en;q=0.7 --write-out \n__VIDA_CURL_META__%{http_code}\t%{content_type}\t%{url_effective} https://nav.gov.hu/ado/afa\ncurl: (28) Connection timed out after 25002 milliseconds\n"
+      "currentSha256": "733a69ccf826bc8dd22b633843e5ea4161f52895cc021f711b835108b3462699",
+      "issueCreated": true,
+      "message": "Change recorded; production rules were not modified."
     },
     {
       "sourceId": "HU-NAV-INFO-2026",
-      "status": "error",
+      "status": "changed",
       "previousSha256": "67c75d8d7ab3994ba779da6b4953336d2806ccfc788f2f40ae097543620ab036",
-      "currentSha256": null,
-      "issueCreated": false,
-      "message": "native fetch failed: fetch failed; curl/IPv4 fallback failed: Command failed: curl --ipv4 --fail --location --silent --show-error --max-time 25 --user-agent ViDA-Regulatory-Monitor/0.1 (+https://github.com/Patrik2020/vida-vat-platform) --header Accept: text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5 --header Accept-Language: hu-HU,hu;q=0.9,en;q=0.7 --write-out \n__VIDA_CURL_META__%{http_code}\t%{content_type}\t%{url_effective} https://nav.gov.hu/ugyfeliranytu/nezzen-utana/inf_fuz/2026\ncurl: (28) Connection timed out after 25002 milliseconds\n"
+      "currentSha256": "7882b9e6f8082b31dbc7a27e3016798d5b6c83a2adb915bfefb7e2188122fd29",
+      "issueCreated": true,
+      "message": "Change recorded; production rules were not modified."
     },
     {
       "sourceId": "EU-VIDA-OVERVIEW",

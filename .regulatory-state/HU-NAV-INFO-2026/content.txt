@@ -273,10 +273,13 @@ Személyi jövedelemadó
 Illetékek
 Ingatlan-adásvétel
 Gépjárműadó
-Szociális hozzájárulási adó
-Egészségügyi szolgáltatási járulék
+Regisztrációs Adó
+Regisztrációs Adó
+Felhívjuk szíves figyelmét, hogy ha a NAV következő oldalain 2018. január 1-je után közzétett tájékoztatóknak megfelelően jár el, akkor az adózás rendjéről szóló 2017. évi CL. törvény 247. §-a alapján jogkövetkezmény az Ön részére nem állapítható meg. A fentiek alkalmazása az esetleges adóhiány megfizetése alól nem mentesít.
 eÁFA
 Társadalombiztosítás
+Szociális hozzájárulási adó
+Egészségügyi szolgáltatási járulék
 eNyugta
 Társasági adó
 Kisvállalati adó (kiva)
@@ -642,10 +645,11 @@ Személyi jövedelemadó
 Illetékek
 Ingatlan-adásvétel
 Gépjárműadó
-Szociális hozzájárulási adó
-Egészségügyi szolgáltatási járulék
+Regisztrációs Adó
 eÁFA
 Társadalombiztosítás
+Szociális hozzájárulási adó
+Egészségügyi szolgáltatási járulék
 eNyugta
 Társasági adó
 Kisvállalati adó (kiva)

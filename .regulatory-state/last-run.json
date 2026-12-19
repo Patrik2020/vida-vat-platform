@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-18T09:35:11.794Z",
+  "checkedAt": "2026-12-19T09:12:19.051Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
     "bootstrap": 0,
-    "unchanged": 2,
-    "changed": 2,
+    "unchanged": 3,
+    "changed": 1,
     "errors": 3
   },
   "results": [
@@ -19,27 +19,27 @@
     },
     {
       "sourceId": "HU-NAV-VAT-INDEX",
-      "status": "changed",
-      "previousSha256": "f314155e39393ea336fa568979baf37d7bbc7bf76e884e96a777af7c7c6213bc",
+      "status": "unchanged",
+      "previousSha256": "733a69ccf826bc8dd22b633843e5ea4161f52895cc021f711b835108b3462699",
       "currentSha256": "733a69ccf826bc8dd22b633843e5ea4161f52895cc021f711b835108b3462699",
-      "issueCreated": true,
-      "message": "Change recorded; production rules were not modified."
+      "issueCreated": false,
+      "message": "No normalized content change detected."
     },
     {
       "sourceId": "HU-NAV-INFO-2026",
-      "status": "changed",
-      "previousSha256": "67c75d8d7ab3994ba779da6b4953336d2806ccfc788f2f40ae097543620ab036",
+      "status": "unchanged",
+      "previousSha256": "7882b9e6f8082b31dbc7a27e3016798d5b6c83a2adb915bfefb7e2188122fd29",
       "currentSha256": "7882b9e6f8082b31dbc7a27e3016798d5b6c83a2adb915bfefb7e2188122fd29",
-      "issueCreated": true,
-      "message": "Change recorded; production rules were not modified."
+      "issueCreated": false,
+      "message": "No normalized content change detected."
     },
     {
       "sourceId": "EU-VIDA-OVERVIEW",
-      "status": "unchanged",
+      "status": "changed",
       "previousSha256": "9d5ed3b04f7adfb7cd52158f5b2bd70e93486a283e42ad5760e8256289cb7332",
-      "currentSha256": "9d5ed3b04f7adfb7cd52158f5b2bd70e93486a283e42ad5760e8256289cb7332",
-      "issueCreated": false,
-      "message": "No normalized content change detected."
+      "currentSha256": "00e46ed5a44da9bd72c2bae03f8fa775dad6db12749b35649f55bd9b4016b8f7",
+      "issueCreated": true,
+      "message": "Change recorded; production rules were not modified."
     },
     {
       "sourceId": "EU-VIDA-DIR-2025-516",

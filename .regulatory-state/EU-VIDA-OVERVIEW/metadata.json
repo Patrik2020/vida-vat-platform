@@ -1,9 +1,9 @@
 {
   "sourceId": "EU-VIDA-OVERVIEW",
-  "fetchedAt": "2026-11-30T13:39:06.337Z",
+  "fetchedAt": "2026-12-19T09:12:19.051Z",
   "finalUrl": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en",
   "httpStatus": 200,
   "contentType": "text/html; charset=utf-8",
-  "sha256": "9d5ed3b04f7adfb7cd52158f5b2bd70e93486a283e42ad5760e8256289cb7332",
-  "normalizedCharacters": 8394
+  "sha256": "00e46ed5a44da9bd72c2bae03f8fa775dad6db12749b35649f55bd9b4016b8f7",
+  "normalizedCharacters": 8406
 }

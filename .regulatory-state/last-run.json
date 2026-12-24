@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T09:57:58.935Z",
+  "checkedAt": "2026-12-24T10:21:29.925Z",
   "repository": "Patrik2020/vida-vat-platform",
   "totals": {
     "sources": 7,
@@ -47,7 +47,7 @@
       "previousSha256": "93a852eeee3e18614af7cc32b6279ef3c065d51b78596666940c1c42ffe5c4d1",
       "currentSha256": null,
       "issueCreated": false,
-      "message": "Normalized content is unexpectedly short (0 chars; expected at least 5000)."
+      "message": "native fetch failed: HTTP 502 Bad Gateway; curl/IPv4 fallback failed: Command failed: curl --ipv4 --fail --location --silent --show-error --max-time 25 --user-agent ViDA-Regulatory-Monitor/0.1 (+https://github.com/Patrik2020/vida-vat-platform) --header Accept: text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5 --header Accept-Language: en,en-US;q=0.9 --write-out \n__VIDA_CURL_META__%{http_code}\t%{content_type}\t%{url_effective} https://eur-lex.europa.eu/eli/dir/2025/516/oj\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\n"
     },
     {
       "sourceId": "EU-VIDA-REG-2025-517",
@@ -55,7 +55,7 @@
       "previousSha256": "ea8db4cc82cfca032650cd2a1f48a1fff0a7b8b4c3fc8ada5a7ae2ebe0d24257",
       "currentSha256": null,
       "issueCreated": false,
-      "message": "Normalized content is unexpectedly short (0 chars; expected at least 3000)."
+      "message": "native fetch failed: The operation was aborted due to timeout; curl/IPv4 fallback failed: Command failed: curl --ipv4 --fail --location --silent --show-error --max-time 25 --user-agent ViDA-Regulatory-Monitor/0.1 (+https://github.com/Patrik2020/vida-vat-platform) --header Accept: text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5 --header Accept-Language: en,en-US;q=0.9 --write-out \n__VIDA_CURL_META__%{http_code}\t%{content_type}\t%{url_effective} https://eur-lex.europa.eu/eli/reg/2025/517/oj\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\n"
     },
     {
       "sourceId": "EU-VIDA-IMPL-2025-518",
@@ -63,7 +63,7 @@
       "previousSha256": "955ae966435b5d9dc3a1829bb00566e4f7ff1b1279624dfe9d11ffa5519af4e6",
       "currentSha256": null,
       "issueCreated": false,
-      "message": "Normalized content is unexpectedly short (0 chars; expected at least 3000)."
+      "message": "native fetch failed: The operation was aborted due to timeout; curl/IPv4 fallback failed: Command failed: curl --ipv4 --fail --location --silent --show-error --max-time 25 --user-agent ViDA-Regulatory-Monitor/0.1 (+https://github.com/Patrik2020/vida-vat-platform) --header Accept: text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5 --header Accept-Language: en,en-US;q=0.9 --write-out \n__VIDA_CURL_META__%{http_code}\t%{content_type}\t%{url_effective} https://eur-lex.europa.eu/eli/reg_impl/2025/518/oj\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\n"
     }
   ]
 }

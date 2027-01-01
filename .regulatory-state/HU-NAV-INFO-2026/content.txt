@@ -268,7 +268,6 @@ Nyugdíjas évek
 Ügyintézési kisokos
 Adózás rendje
 Adózási kérdés
-Adóelőleg-nyilatkozat
 Személyi jövedelemadó
 Illetékek
 Ingatlan-adásvétel
@@ -640,7 +639,6 @@ Nyugdíjas évek
 Ügyintézési kisokos
 Adózás rendje
 Adózási kérdés
-Adóelőleg-nyilatkozat
 Személyi jövedelemadó
 Illetékek
 Ingatlan-adásvétel
@@ -792,8 +790,6 @@ Eljárási szabályok
 35. Bankkártyás adófizetés 2026.01.21.
 2026.01.21.
 37. Köztartozásmentes adózói adatbázis 2026.01.21.
-2026.07.15.
-56. A végrehajtási eljárás alapvető szabályai 2026. 07. 15.
 2026.12.02.
 60. A végelszámolási eljárás tudnivalói 2026.12.02.
 2026.02.02.
@@ -908,4 +904,4 @@ Elérhetőségek
 Cím: 1054 Budapest, Széchenyi utca 2.
 Telefon: +36 (1) 428 51 00
 A honlapon szereplő információk változatlan tartalommal és formában szabadon terjeszthetők.
-2026 © A Nemzeti Adó- és Vámhivatal weboldalai szerzői jogvédelem alatt állnak.
+2027 © A Nemzeti Adó- és Vámhivatal weboldalai szerzői jogvédelem alatt állnak.
